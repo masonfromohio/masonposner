@@ -1,10 +1,10 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "Lab Members and Alumni",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Undergraduate students work in our lab both during the academic year and as paid research assistants during the summer. Read below for info on some of the current lab members and lab alumni. If you are a current AU student and are interested in becoming part of our group email Mason Posner.\n\n\n\nOur summer 2025 lab crew: Kiera Kaeser, Marin Dixon, and Molly Coleman.\n\n\n\n\n\n\n\n\nMuch of the lab was at the 2025 OHZU meeting. From left to right: Sydney McMillan ’25, Maddie Dolenga ’25, Taylor Garver, Ella Ives, Erica Samples ’25, and Tori Haggit ’25. Maddie will be starting medical school at LMU-DCOM Knoxville in the Fall of 2025. Erica will be entering the College of Optometry at The Ohio State University.\n\n\n\n\n\n\n\nTaylor Garver is finishing her undergraduate degree in the Cleveland Clinic Medical Lab Science program. Bryce Patterson ’23 is in the DO program at Lake Erie College of Medicine.\n\n\n\n\n\n\n\n\n\n\n\nTeddy Togliatti ’25 works at Ohio Health and is currently applying to medical school.\n\n\n\n\n\n\n\nMadison Suttle ’22 and Emma Arra ’24. Madison is a sample processing technician at Charles River Laboratories and Emma is a lab technician in a CAR-T cell lab at the Cleveland Clinic with previous experience at the FDA.\n\n\n\n\n\n\n\n\n\n\n\nEmmaline Kepp ’19 and Brandon Andrew ’18. Emmaline is a cell culture technologist at a biotechnology company. Brandon earned his MS in Entrepreneurial Biotechology at Case Western Reserve University and is a project manager in the healthcare entreprenuership industry.\n\n\n\n\n\n\n\nKelly Murray ’16 went on to earn her MS in Molecular Biology at Cornell University and is now an Assistant Professor of Biology at Tompkins Cortland Community College.\n\n\n\n\n\n\n\n\n\n\n\nA former lab trip to the Great Lakes Vision meeting on The Ohio State University campus with Jackie Skiba ’10, Phillip Wages ’11, and Amy Drossman ’11. Jackie works in quality control at the J.M. Smucker company in Ohio, Phillip went on to get his PhD in toxicology at UNC Chapel Hill and is an Associate Director at Estee Lauder, and Amy is a Doctor of Optometry.\n\n\n\n\n\n\n\nBecky Richards ’04 and Mike Danko ’04. Becky went on to earn her MD/PhD at Oregon Health and Science University and is now an Assistant Professor at the University of Wisconsin-Madison with a specialty in pediatric oncology. Mike earned his MD at The Ohio State University and is an anesthesiologist.\n\n\n\n\n\nCheck back for more history on past lab members and what they have been doing since graduating from Ashland University."
   },
   {
     "objectID": "index.html",
@@ -14,67 +14,32 @@
     "text": "Mason Posner\nTrustees’ Distinguished Professor of Biology\nAshland University\nDepartment of Biology and Toxicology\nI am a Professor in the Department of Biology and Toxicology in the College of Arts and Sciences at Ashland University, a medium sized private institution in Ohio. My undergraduate research students and I use a small tropical fish called the zebrafish to study the development of the ocular lens and what can go wrong to produce cataracts, one of the leading causes of human blindness. We use CRISPR gene editing to investigate the molecular machinery behind lens biology and aging with the support of funding from the National Eye Institute.\n\nI teach a number of courses including Marine Biology, Vertebrate Biology, Cell Biology, and Molecular Biology, as well as a seminar on professional development for science majors. I direct Ashland University’s Choose Ohio First scholarship program for STEM students and co-founded the Ohio Zebrafish Undergraduate Research Conference (OHZU)."
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
+    "objectID": "posts/2025-06-18-new-website/index.html",
+    "href": "posts/2025-06-18-new-website/index.html",
+    "title": "New Website is Live",
     "section": "",
-    "text": "You can find a list of publications on my Google Scholar page or this National Library of Medicine page. Papers are listed below with some selected data highlights."
+    "text": "For a few years I have wanted to make a new professional website using R. Thanks to guidance from this very helpful post by Sam Shanny-Csik my new site is now live using Quarto. These pages are currently hosted using GitHub pages, but I plan to move them to Netlify later this summer.\nWorking on this site has been a great opportunity to also learn R Markdown, which I have been integrating into my data analysis workflow.\nWhile there has been some learning curve, in the end I have preferred working with Quarto over my old Wordpress site. There are many other Quarto users with helpful guides for altering webpage style."
   },
   {
-    "objectID": "index.html#trustees-distinguished-professor-of-biology",
-    "href": "index.html#trustees-distinguished-professor-of-biology",
-    "title": "Mason Posner",
-    "section": "Trustees Distinguished Professor of Biology",
-    "text": "Trustees Distinguished Professor of Biology\nI am a Professor in the Department of Biology/Toxicology in the College of Arts and Sciences at Ashland University, a medium sized private school in Ohio. My undergraduate research students and I use a small tropical fish called the zebrafish to study the development of the ocular lens and what can go wrong to produce cataracts, one of the leading causes of human blindness. We use CRISPR gene editing to discover and investigate the molecular machinery behind lens biology with the support of funding from the National Institutes of Health. I teach a number of courses including Marine Biology, Zoology, Cell Biology and Molecular Biology, as well as a seminar on professional development for science majors. I direct our Choose Ohio First scholarship program for STEM students and developed the social media outreach and alumni engagement for our science programs."
-  },
-  {
-    "objectID": "index.html#mason-posner",
-    "href": "index.html#mason-posner",
-    "title": "Mason Posner",
+    "objectID": "posts/2025-04-24-defenses/index.html",
+    "href": "posts/2025-04-24-defenses/index.html",
+    "title": "Honors Capstone Defenses",
     "section": "",
-    "text": "I am a Professor in the Department of Biology/Toxicology in the College of Arts and Sciences at Ashland University, a medium sized private school in Ohio. My undergraduate research students and I use a small tropical fish called the zebrafish to study the development of the ocular lens and what can go wrong to produce cataracts, one of the leading causes of human blindness. We use CRISPR gene editing to discover and investigate the molecular machinery behind lens biology with the support of funding from the National Institutes of Health. I teach a number of courses including Marine Biology, Zoology, Cell Biology and Molecular Biology, as well as a seminar on professional development for science majors. I direct our Choose Ohio First scholarship program for STEM students and developed the social media outreach and alumni engagement for our science programs."
+    "text": "Taylor Garver and Erica Samples both successfully defended their honors capstone research in front of family, friends, and faculty today! Taylor used CRISPR gene editing to show that the gene c1qbp plays a role in eye lens development, laying the foundation for understanding how the mitochondrial matrix protein it codes for contributes to formation of the lens. Taylor was accepted to the Medical Lab Science (MLS) program at the Cleveland Clinic, where she will complete her fourth year of undergraduate studies and earn her MLS certification.\nErica explored the function of another gene, ell2, which codes for a protein involved in producing mRNA. The function of this gene and protein are also unknown in the lens, but Erica’s data suggests that its loss does impact lens development. Erica will graduate this Spring as one of Ashland University’s validictorians and will start in The Ohio State University’s College of Optometry this Fall.\n\n\n\n\n\n\nTaylor Garver celebrates her successfull defense\n\n\n\n\n\n\n\nErica Samples with images of her crispant zebrafish and their lenses"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
+    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
   },
   {
-    "objectID": "research.html#research-area-2",
-    "href": "research.html#research-area-2",
+    "objectID": "research.html#using-zebrafish-to-study-vision",
+    "href": "research.html#using-zebrafish-to-study-vision",
     "title": "Research",
-    "section": "Research area 2",
-    "text": "Research area 2"
-  },
-  {
-    "objectID": "research.html#research-area-3",
-    "href": "research.html#research-area-3",
-    "title": "Research",
-    "section": "Research area 3",
-    "text": "Research area 3"
-  },
-  {
-    "objectID": "research.html#discovery-of-novel-molecular-mechanisms-of-lens-development",
-    "href": "research.html#discovery-of-novel-molecular-mechanisms-of-lens-development",
-    "title": "What can zebrafish tell us about blindness?",
-    "section": "Discovery of novel molecular mechanisms of lens development",
-    "text": "Discovery of novel molecular mechanisms of lens development\nThis would be a description of"
-  },
-  {
-    "objectID": "research.html#lens-aging",
-    "href": "research.html#lens-aging",
-    "title": "What can zebrafish tell us about blindness?",
-    "section": "Lens aging",
-    "text": "Lens aging"
-  },
-  {
-    "objectID": "research.html#lens-crystallins",
-    "href": "research.html#lens-crystallins",
-    "title": "What can zebrafish tell us about blindness?",
-    "section": "Lens crystallins",
-    "text": "Lens crystallins"
+    "section": "",
+    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
   },
   {
     "objectID": "research.html#what-genes-regulate-eye-lens-development",
@@ -98,13 +63,6 @@
     "text": "What happens as the lens ages?\nBecause most of the cells in the lens lack nuclei they are not able to replace proteins as they age. This makes the lens an excellent model for studying protein aging in particular, and molecular aging in general. This aging is the cause of most lens cataracts, the leading cause of human blindness worldwide, and presbyopia, the inability to focus up close as we get older.\nZebrafish typically have a lifespan of 3-5 years in a research laboratory. This means that zebrafish become “middle-aged” by 3 years, allowing us to more quickly study the effects of aging."
   },
   {
-    "objectID": "research.html#using-zebrafish-to-study-vision",
-    "href": "research.html#using-zebrafish-to-study-vision",
-    "title": "Research",
-    "section": "",
-    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
-  },
-  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
@@ -112,18 +70,60 @@
     "text": "I teach a range of courses from Vertebrate and Marine Biology to Cell and Molecular Biology. I also teach our department’s seminar course in Professional Development, a science-focused career development course. Here are some examples of course trips and projects."
   },
   {
-    "objectID": "teaching.html#vertebrate-biology",
-    "href": "teaching.html#vertebrate-biology",
+    "objectID": "teaching.html#vertebrate-biology-bio-328",
+    "href": "teaching.html#vertebrate-biology-bio-328",
     "title": "Teaching",
-    "section": "Vertebrate Biology",
-    "text": "Vertebrate Biology\nIn the Spring of 2025 we visited the Columbus Zoo where we got a behind the scenes tour of the giraffes and met with Ashland University alumna and pinniped animal handler Courtney Kourie to learn about the care and training of the zoo’s seals and sea lions.\n\n\n\n\n\n\n\n\n\nVisiting giraffe stables at the Columbus Zoo\n\n\n\n\n\n\n\nSea lion training with Ashland University alumna Courtney Kourie"
+    "section": "Vertebrate Biology (Bio 328)",
+    "text": "Vertebrate Biology (Bio 328)\nIn the Spring of 2025 we visited the Columbus Zoo where we got a behind the scenes tour of the giraffes and met with Ashland University alumna and pinniped animal handler Courtney Kourie to learn about the care and training of the zoo’s seals and sea lions.\n\n\n\n\n\n\nVisiting giraffe stables at the Columbus Zoo\n\n\n\n\n\n\n\nSea lion training with Ashland University alumna Courtney Kourie"
   },
   {
-    "objectID": "teaching.html#marine-biology",
-    "href": "teaching.html#marine-biology",
+    "objectID": "teaching.html#marine-biology-bio-412",
+    "href": "teaching.html#marine-biology-bio-412",
     "title": "Teaching",
-    "section": "Marine Biology",
-    "text": "Marine Biology\nThis course has included a capstone trip to the Outer Banks of North Carolina:\n\n\n\n\n\n\n\n\n\nKayaking off Manteo Island in the Outer Banks\n\n\n\n\n\n\n\nHatteras Island Lighthouse"
+    "section": "Marine Biology (Bio 412)",
+    "text": "Marine Biology (Bio 412)\nThis course included a capstone trip to the Outer Banks of North Carolina until 2018. In the Spring of 2026 I developed a new field experience at the Duke Marine Laboratory in Beaufort, North Carolina.\nPrior to 2020 the class included a trip to the Kitty Hawk region of the Outer Banks of North Carolina:\n\n\n\n\n\n\nKayaking off Manteo Island in the Outer Banks\n\n\n\n\n\n\n\nHatteras Island Lighthouse"
+  },
+  {
+    "objectID": "teaching.html#cell-biology-bio-424",
+    "href": "teaching.html#cell-biology-bio-424",
+    "title": "Teaching",
+    "section": "Cell Biology (Bio 424)",
+    "text": "Cell Biology (Bio 424)\nDuring lab students use various imaging techniques on a variety of cell types:\n\n\n\nStudent images of human cheek cells under brightfield and phase contrast microscopy\n\n\n\n\n\nCultured Hep2 cells imaged with DAPI to show nuclei and an actin green stain"
+  },
+  {
+    "objectID": "teaching.html#molecular-biology-bio-428",
+    "href": "teaching.html#molecular-biology-bio-428",
+    "title": "Teaching",
+    "section": "Molecular Biology (Bio 428)",
+    "text": "Molecular Biology (Bio 428)\nStudents used a variety of techniques to genotype members of the class for a single nucleotide polymorphism (SNP), including restriction enzyme digest, Sanger sequencing, and high resolution melt. They compared the prevalence of different genotypes in the class to proportions reported in public databases for the global population. Below is an example of a figure generated by one student to present these data:\n\n\n\nGenotyping for an SNP in the gene CDK3"
+  },
+  {
+    "objectID": "posts/2025-03-22-OHZU-2025/index.html",
+    "href": "posts/2025-03-22-OHZU-2025/index.html",
+    "title": "3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University",
+    "section": "",
+    "text": "The third Ohio Zebrafish Undergraduate Research Conference (OHZU) was held at Ashland University on March 22nd. I co-founded this conference in 2019 with my colleague Sarah Petersen from Kenyon College. This year we were joined by Monica Blatnik of Oberlin College, who will host our 4th meeting in 2027.\n\n\n\n\n\n\nCo-organizer Sarah Petersen recognizes our best presentation awardee, Gabriel Otubu, from the University of Maryland, Baltimore County\n\n\n\n\n\n\n\nSix students from our lab presented at the meeting\n\n\n\n\n\n\n\n\nLab member Maddie Dolenga wins honorable mention for best presentation"
+  },
+  {
+    "objectID": "posts/2025-05-31-ARVO-2025/index.html",
+    "href": "posts/2025-05-31-ARVO-2025/index.html",
+    "title": "Association for Research in Vision and Ophthalmology meeting ’25",
+    "section": "",
+    "text": "Two undergraduates from our lab and one recent alum traveled with me to Salt Lake City to present three poster presentations at the annual meeting of the Association for Research in Vision and Ophthalmology (ARVO) annual meeting. Taylor Garver and Kiera Kaeser presented data from our CRISPR screens to identify novel genes involved in lens development. Lab alumnus Teddy Togliatti was a co-author on a poster with our collaborator Dylan Farnsworth from the University at Albany on single-cell RNA-seq analysis of zebrafish larvae with a disabled gene for the transcription factor cebpg. I presented a bulk RNA-seq analysis of our alpha crystallin mutants.\nIn between sessions we had the chance to hike up in the hills near the University of Utah and visit the Natural History Museum of Utah.\n\n\n\n\n\n\nLab members Taylor Garver and Kiera Kaeser are ready to present their research using CRISPR to identify novel genes involved in lens development\n\n\n\n\n\n\n\nHiking in the hills outside Salt Lake City between meeting sessions with Taylor, Kiera, and recent lab alumnus Teddy Togliatti"
+  },
+  {
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
+    "section": "",
+    "text": "New Website is Live\n\n\n\nR\n\n\n\nUsing Quarto and R to make a new professional site\n\n\n\n\n\n\nJun 18, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nAssociation for Research in Vision and Ophthalmology meeting ’25\n\n\n\nMeetings\n\n\n\nThe lab heads to Salt Lake City to present our work\n\n\n\n\n\n\nMay 31, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nHonors Capstone Defenses\n\n\n\nStudents\n\n\n\nErica and Taylor successfully defend their research\n\n\n\n\n\n\nApr 24, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University\n\n\n\nMeetings\n\n\n\nThis year’s meeting brought 67 participants from 11 institutions and 4 companies\n\n\n\n\n\n\nMar 22, 2025\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "You can find a list of publications on my Google Scholar page or this National Library of Medicine page. Papers are listed below with some selected data highlights."
   },
   {
     "objectID": "publications.html#section",
@@ -144,7 +144,7 @@
     "href": "publications.html#section-2",
     "title": "Publications",
     "section": "2021",
-    "text": "2021\nFarnsworth, D, M. Posner, A. Miller. 2021. Single cell transcriptomics of the developing zebrafish lens and identification of putative controllers of lens development. Exp Eye Res 108535\n\n\n\n\n\n\n\n\n\nThe first single-cell gene expression atlas for any vertebrate lens published with collaborator Dr. Dylan Farnsworth (Figure 1)\n\n\n\n\n\n\n\nThis analysis identified numerous genes with strong lens expression but no known reported lens function. We are screening these genes with CRISPR editing to explore novel lens development mechanisms (Figure 7)"
+    "text": "2021\nFarnsworth, D, M. Posner, A. Miller. 2021. Single cell transcriptomics of the developing zebrafish lens and identification of putative controllers of lens development. Exp Eye Res 108535\n\n\n\n\n\n\nThe first single-cell gene expression atlas for any vertebrate lens published with collaborator Dr. Dylan Farnsworth (Figure 1)\n\n\n\n\n\n\n\nThis analysis identified numerous genes with strong lens expression but no known reported lens function. We are screening these genes with CRISPR editing to explore novel lens development mechanisms (Figure 7)"
   },
   {
     "objectID": "publications.html#section-3",
@@ -222,89 +222,5 @@
     "title": "Publications",
     "section": "1999",
     "text": "1999\nPosner, M., M. Kantorow and J. Horwitz. 1999. Cloning, sequencing and differential expression of αB-crystallin in the zebrafish, Danio rerio. Biochimica et Biophysica Acta – Gene Structure and Expression. 1447: 271-277\nPosner, M. and R.J. Lavenberg. 1999. Movement of California halibut, Paralichthys californicus, along the coast of California. California Department of Fish and Game. 85: 45-55\nPosner, M. and R.J. Lavenberg. 1999. Kasatkia seigeli, a new species of Stichaeid (Perciformes: Stichaeidae) from California. Copeia. 1999(4): 1035-1040"
-  },
-  {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
-    "section": "",
-    "text": "New Website is Live\n\n\n\nR\n\n\n\nUsing Quarto and R to make a new professional site\n\n\n\n\n\n\nJun 18, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAssociation for Research in Vision and Ophthalmology meeting ’25\n\n\n\nMeetings\n\n\n\nThe lab heads to Salt Lake City to present our work\n\n\n\n\n\n\nMay 31, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHonors Capstone Defenses\n\n\n\nStudents\n\n\n\nErica and Taylor successfully defend their research\n\n\n\n\n\n\nApr 24, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University\n\n\n\nMeetings\n\n\n\nThis year’s meeting brought 67 participants from 11 institutions and 4 companies\n\n\n\n\n\n\nMar 22, 2025\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "posts/2025-05-31-ARVO-2025/index.html",
-    "href": "posts/2025-05-31-ARVO-2025/index.html",
-    "title": "Association for Research in Vision and Ophthalmology meeting ’25",
-    "section": "",
-    "text": "Two undergraduates from our lab and one recent alum traveled with me to Salt Lake City to present three poster presentations at the annual meeting of the Association for Research in Vision and Ophthalmology (ARVO) annual meeting. Taylor Garver and Kiera Kaeser presented data from our CRISPR screens to identify novel genes involved in lens development. Lab alumnus Teddy Togliatti was a co-author on a poster with our collaborator Dylan Farnsworth from the University at Albany on single-cell RNA-seq analysis of zebrafish larvae with a disabled gene for the transcription factor cebpg. I presented a bulk RNA-seq analysis of our alpha crystallin mutants.\nIn between sessions we had the chance to hike up in the hills near the University of Utah and visit the Natural History Museum of Utah.\n\n\n\n\n\n\n\n\n\nLab members Taylor Garver and Kiera Kaeser are ready to present their research using CRISPR to identify novel genes involved in lens development\n\n\n\n\n\n\n\nHiking in the hills outside Salt Lake City between meeting sessions with Taylor, Kiera, and recent lab alumnus Teddy Togliatti"
-  },
-  {
-    "objectID": "teaching.html#cell-biology",
-    "href": "teaching.html#cell-biology",
-    "title": "Teaching",
-    "section": "Cell Biology",
-    "text": "Cell Biology\nDuring lab students use various imaging techniques on a variety of cell types:\n\n\n\nStudent images of human cheek cells under brightfield and phase contrast microscopy\n\n\n\n\n\nCultured Hep2 cells imaged with DAPI to show nuclei and an actin green stain"
-  },
-  {
-    "objectID": "teaching.html#molecular-biology",
-    "href": "teaching.html#molecular-biology",
-    "title": "Teaching",
-    "section": "Molecular Biology",
-    "text": "Molecular Biology\nStudents used a variety of techniques to genotype members of the class for a single nucleotide polymorphism (SNP), including restriction enzyme digest, Sanger sequencing, and high resolution melt. They compared the prevalence of different genotypes in the class to proportions reported in public databases for the global population. Below is an example of a figure generated by one student to present these data:\n\n\n\nGenotyping for an SNP in the gene CDK3"
-  },
-  {
-    "objectID": "teaching.html#vertebrate-biology-bio-328",
-    "href": "teaching.html#vertebrate-biology-bio-328",
-    "title": "Teaching",
-    "section": "Vertebrate Biology (Bio 328)",
-    "text": "Vertebrate Biology (Bio 328)\nIn the Spring of 2025 we visited the Columbus Zoo where we got a behind the scenes tour of the giraffes and met with Ashland University alumna and pinniped animal handler Courtney Kourie to learn about the care and training of the zoo’s seals and sea lions.\n\n\n\n\n\n\n\n\n\nVisiting giraffe stables at the Columbus Zoo\n\n\n\n\n\n\n\nSea lion training with Ashland University alumna Courtney Kourie"
-  },
-  {
-    "objectID": "teaching.html#marine-biology-bio-412",
-    "href": "teaching.html#marine-biology-bio-412",
-    "title": "Teaching",
-    "section": "Marine Biology (Bio 412)",
-    "text": "Marine Biology (Bio 412)\nThis course has included a capstone trip to the Outer Banks of North Carolina:\n\n\n\n\n\n\n\n\n\nKayaking off Manteo Island in the Outer Banks\n\n\n\n\n\n\n\nHatteras Island Lighthouse"
-  },
-  {
-    "objectID": "teaching.html#cell-biology-bio-424",
-    "href": "teaching.html#cell-biology-bio-424",
-    "title": "Teaching",
-    "section": "Cell Biology (Bio 424)",
-    "text": "Cell Biology (Bio 424)\nDuring lab students use various imaging techniques on a variety of cell types:\n\n\n\nStudent images of human cheek cells under brightfield and phase contrast microscopy\n\n\n\n\n\nCultured Hep2 cells imaged with DAPI to show nuclei and an actin green stain"
-  },
-  {
-    "objectID": "teaching.html#molecular-biology-bio-428",
-    "href": "teaching.html#molecular-biology-bio-428",
-    "title": "Teaching",
-    "section": "Molecular Biology (Bio 428)",
-    "text": "Molecular Biology (Bio 428)\nStudents used a variety of techniques to genotype members of the class for a single nucleotide polymorphism (SNP), including restriction enzyme digest, Sanger sequencing, and high resolution melt. They compared the prevalence of different genotypes in the class to proportions reported in public databases for the global population. Below is an example of a figure generated by one student to present these data:\n\n\n\nGenotyping for an SNP in the gene CDK3"
-  },
-  {
-    "objectID": "posts/2025-04-24-defenses/index.html",
-    "href": "posts/2025-04-24-defenses/index.html",
-    "title": "Honors Capstone Defenses",
-    "section": "",
-    "text": "Taylor Garver and Erica Samples both successfully defended their honors capstone research in front of family, friends, and faculty today! Taylor used CRISPR gene editing to show that the gene c1qbp plays a role in eye lens development, laying the foundation for understanding how the mitochondrial matrix protein it codes for contributes to formation of the lens. Taylor was accepted to the Medical Lab Science (MLS) program at the Cleveland Clinic, where she will complete her fourth year of undergraduate studies and earn her MLS certification.\nErica explored the function of another gene, ell2, which codes for a protein involved in producing mRNA. The function of this gene and protein are also unknown in the lens, but Erica’s data suggests that its loss does impact lens development. Erica will graduate this Spring as one of Ashland University’s validictorians and will start in The Ohio State University’s College of Optometry this Fall.\n\n\n\n\n\n\n\n\n\nTaylor Garver celebrates her successfull defense\n\n\n\n\n\n\n\nErica Samples with images of her crispant zebrafish and their lenses"
-  },
-  {
-    "objectID": "posts/2025-03-22-OHZU-2025/index.html",
-    "href": "posts/2025-03-22-OHZU-2025/index.html",
-    "title": "3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University",
-    "section": "",
-    "text": "The third Ohio Zebrafish Undergraduate Research Conference (OHZU) was held at Ashland University on March 22nd. I co-founded this conference in 2019 with my colleague Sarah Petersen from Kenyon College. This year we were joined by Monica Blatnik of Oberlin College, who will host our 4th meeting in 2027.\n\n\n\n\n\n\n\n\n\nCo-organizer Sarah Petersen recognizes our best presentation awardee, Gabriel Otubu, from the University of Maryland, Baltimore County\n\n\n\n\n\n\n\nSix students from our lab presented at the meeting\n\n\n\n\n\n\n\n\nLab member Maddie Dolenga wins honorable mention for best presentation"
-  },
-  {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "Lab Members and Alumni",
-    "section": "",
-    "text": "Undergraduate students work in our lab both during the academic year and as paid research assistants during the summer. Read below for info on some of the current lab members and lab alumni. If you are a current AU student and are interested in becoming part of our group email Mason Posner.\n\n\n\nOur summer 2025 lab crew: Kiera Kaeser, Marin Dixon, and Molly Coleman.\n\n\n\n\n\n\n\n\n\n\n\nMuch of the lab was at the 2025 OHZU meeting. From left to right: Sydney McMillan ’25, Maddie Dolenga ’25, Taylor Garver, Ella Ives, Erica Samples ’25, and Tori Haggit ’25. Maddie will be starting medical school at LMU-DCOM Knoxville in the Fall of 2025. Erica will be entering the College of Optometry at The Ohio State University.\n\n\n\n\n\n\n\nTaylor Garver is finishing her undergraduate degree in the Cleveland Clinic Medical Lab Science program. Bryce Patterson ’23 is in the DO program at Lake Erie College of Medicine\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTeddy Togliatti ’25 works at Ohio Health and is currently applying to medical school.\n\n\n\n\n\n\n\nMadison Suttle ’22 and Emma Arra ’24. Madison is a sample processing technician at Charles River Laboratories and Emma is a lab technician in a CAR-T cell lab at the Cleveland Clinic with previous experience at the FDA.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEmmaline Kepp ’19 and Brandon Andrew ’18. Emmaline is a cell culture technologist at a biotechnology company. Brandon earned his MS in Entrepreneurial Biotechology at Case Western Reserve University and is a project manager in the healthcare entreprenuership industry.\n\n\n\n\n\n\n\nKelly Murray ’16 went on to earn her MS in Molecular Biology at Cornell University and is now an Assistant Professor of Biology at Tompkins Cortland Community College.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA former lab trip to the Great Lakes Vision meeting on The Ohio State University campus with Jackie Skiba ’10, Phillip Wages ’11, and Amy Drossman ’11. Jackie works in quality control at the J.M. Smucker company in Ohio, Phillip went on to get his PhD in toxicology at UNC Chapel Hill and is an Associate Director at Estee Lauder, and Amy is a Doctor of Optometry.\n\n\n\n\n\n\n\nBecky Richards ’04 and Mike Danko ’04. Becky went on to earn her MD/PhD at Oregon Health and Science University and is now an Assistant Professor at the University of Wisconsin-Madison with a specialty in pediatric oncology. Mike earned his MD at The Ohio State University and is an anesthesiologist.\n\n\n\n\n\nCheck back for more history on past lab members and what they have been doing since graduating from Ashland University."
-  },
-  {
-    "objectID": "posts/2025-06-18-new-website/index.html",
-    "href": "posts/2025-06-18-new-website/index.html",
-    "title": "New Website is Live",
-    "section": "",
-    "text": "For a few years I have wanted to make a new professional website using R. Thanks to guidance from this very helpful post by Sam Shanny-Csik my new site is now live using Quarto. These pages are currently hosted using GitHub pages, but I plan to move them to Netlify later this summer.\nWorking on this site has been a great opportunity to also learn R Markdown, which I have been integrating into my data analysis workflow.\nWhile there has been some learning curve, in the end I have preferred working with Quarto over my old Wordpress site. There are many other Quarto users with helpful guides for altering webpage style."
   }
 ]
