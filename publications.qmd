@@ -4,6 +4,12 @@ title: "Publications"
 
 You can find a list of publications on my [Google Scholar page](https://scholar.google.com/citations?user=rfSjsnkAAAAJ&hl=en) or this [National Library of Medicine page](https://www.ncbi.nlm.nih.gov/myncbi/mason.posner.1/bibliography/public/). Papers are listed below with some selected data highlights.
 
+## 2026
+
+**Posner, M.** 2026. Contributions of aquatic organisms to understanding the vertebrate ocular lens. *Front. Ophthalmol.* 6:1900415 [Article link](https://doi.org/10.3389/fopht.2026.1900415)\
+
+![A review of how diverse aquatic species have contributed to understanding lens biology, from squid and cetaceans to tilapia, newts and zebrafish. Illustration by Marin Dixon (Figure 1)](media/2026 paper fig 1.png){width=6in fig-align="left"}
+
 ## 2024
 
 **Posner, M.**, T. Garver, T. Kaye, S. Brdicka, M. Suttle, B. Patterson, D.R. Farnsworth. 2024. Loss of αBa-crystallin, but not αA-crystallin, increases age-related cataract in the zebrafish lens. *Exp. Eye Res.* 109918 [PubMed link](https://pubmed.ncbi.nlm.nih.gov/38705506/)\
