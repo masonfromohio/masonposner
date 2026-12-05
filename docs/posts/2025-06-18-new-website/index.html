@@ -178,6 +178,16 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<script>
+// Fill the footer's "Last updated" date from when GitHub Pages last published this page.
+document.addEventListener("DOMContentLoaded", function () {
+  var d = new Date(document.lastModified);
+  var el = document.getElementById("last-updated");
+  if (el && !isNaN(d)) {
+    el.textContent = d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  }
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -587,14 +597,45 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>© 2026 Mason Posner · Department of Biology and Toxicology, Ashland University</p>
+</div>   
     <div class="nav-footer-center">
-<p>This website was created with <a href="https://quarto.org/">Quarto</a>.</p>
-</div>
-    <div class="nav-footer-right">
-      &nbsp;
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:mposner@ashland.edu">
+      <i class="bi bi-envelope-fill" role="img" aria-label="Email">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=rfSjsnkAAAAJ&amp;hl=en">
+      <i class="bi bi-gscholar" role="img" aria-label="Google Scholar">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://orcid.org/0000-0003-2817-3395">
+      <i class="bi bi-orcid" role="img" aria-label="ORCiD">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/mason91.bsky.social">
+      <i class="bi bi-bluesky" role="img" aria-label="Bluesky">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/masonposner/">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+</ul>
     </div>
+    <div class="nav-footer-right">
+<p>Built with <a href="https://quarto.org/">Quarto</a> · Last updated <span id="last-updated"></span></p>
+</div>
   </div>
 </footer>
 
