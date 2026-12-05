@@ -8,6 +8,6 @@ draft: FALSE
 format: html
 ---
 
-<!-- Main text goes here. -->
-
 ![Our Spring 2026 lab graduates](lab grads.jpg)
+
+This photo was at our celebratory dinner for three lab members who are moving on to the next steps in their career. Taylor Garver is completing her bachelor's degree in the Medical Lab Science program at the Cleveland Clinic, Ella Ives is entering the physician assistant program at Ashland University, and Kiera Kaeser is starting a masters program at The Ohio State University. Marin Dixon, on the far right, will be returning for one more semester.
