@@ -41,7 +41,9 @@ format:
     theme:
       - flatly
       - brand
-    css: styles.css
+    css:
+      - styles.css
+      - icons.css
     include-after-body: last-updated.html
     toc: true
     link-external-newwindow: true
