@@ -1,0 +1,13 @@
+---
+title: "Lab Graduates on to Next Steps"
+description: "Three members of the lab start graduate and medical lab science programs"
+date: 05-12-2026
+categories: [Students]
+image: lab grads.jpg
+draft: FALSE
+format: html
+---
+
+<!-- Main text goes here. -->
+
+![Our Spring 2026 lab graduates](lab grads.jpg)

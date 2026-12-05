@@ -28,39 +28,11 @@
     "text": "Taylor Garver and Erica Samples both successfully defended their honors capstone research in front of family, friends, and faculty today! Taylor used CRISPR gene editing to show that the gene c1qbp plays a role in eye lens development, laying the foundation for understanding how the mitochondrial matrix protein it codes for contributes to formation of the lens. Taylor was accepted to the Medical Lab Science (MLS) program at the Cleveland Clinic, where she will complete her fourth year of undergraduate studies and earn her MLS certification.\nErica explored the function of another gene, ell2, which codes for a protein involved in producing mRNA. The function of this gene and protein are also unknown in the lens, but Erica’s data suggests that its loss does impact lens development. Erica will graduate this Spring as one of Ashland University’s validictorians and will start in The Ohio State University’s College of Optometry this Fall.\n\n\n\n\n\n\nTaylor Garver celebrates her successfull defense\n\n\n\n\n\n\n\nErica Samples with images of her crispant zebrafish and their lenses"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "posts/2025-03-22-OHZU-2025/index.html",
+    "href": "posts/2025-03-22-OHZU-2025/index.html",
+    "title": "3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University",
     "section": "",
-    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
-  },
-  {
-    "objectID": "research.html#using-zebrafish-to-study-vision",
-    "href": "research.html#using-zebrafish-to-study-vision",
-    "title": "Research",
-    "section": "",
-    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
-  },
-  {
-    "objectID": "research.html#what-genes-regulate-eye-lens-development",
-    "href": "research.html#what-genes-regulate-eye-lens-development",
-    "title": "Research",
-    "section": "What genes regulate eye lens development?",
-    "text": "What genes regulate eye lens development?\nPrevious work from many labs has identified a number of genes required to make a healthy eye lens. Much of this work is done in mammal model species, like the mouse. Here is an excellent review of what is known about the molecular control of lens development. However, there are multiple open questions about lens development and likely many undiscovered controls on the process. We recently worked with our colleague Dylan Farnsworth at the University at Albany to publish the first atlas describing gene expression at the individual cell level during lens development for any vertebrate species. This zebrafish data showed that there are numerous genes that are highly expressed in lens cells with no currently known lens function. We are using CRISPR/Cas9 editing to damage these genes to identify novel mechanisms involved in lens development.\n\n\n\nUndergraduate research students in the lab present results from our screen of novel lens development genes at ARVO meeting in 2025"
-  },
-  {
-    "objectID": "research.html#how-do-the-most-abundant-proteins-in-the-lens-work",
-    "href": "research.html#how-do-the-most-abundant-proteins-in-the-lens-work",
-    "title": "Research",
-    "section": "How do the most abundant proteins in the lens work?",
-    "text": "How do the most abundant proteins in the lens work?\nThe primary job of the lens is to focus incoming light on the retina so that we can produce clear images of our surroundings. Focusing light requires that it be bent, or refracted, much like the light passing through a camera lens. The lens produces this refraction by packing its central fiber cells with large quantities of proteins called lens crystallins. We have used zebrafish to better understand the role that these proteins play during lens development and to compare their function to the same proteins in humans. We have even compared the same lens crystallin protein in animals living in a wide range of temperatures, including the antarctic toothfish, to discover how the protein evolves to function at these temperatures.\n\nIt has been hypothesized that lens crystallins may play broader roles than simply producing the density needed for light refraction. We are currently using CRISPR-generated fish lacking two different alpha-crystallins to explore how their loss may impact developmental processes both within the lens and in other parts of the body."
-  },
-  {
-    "objectID": "research.html#what-happens-as-the-lens-ages",
-    "href": "research.html#what-happens-as-the-lens-ages",
-    "title": "Research",
-    "section": "What happens as the lens ages?",
-    "text": "What happens as the lens ages?\nBecause most of the cells in the lens lack nuclei they are not able to replace proteins as they age. This makes the lens an excellent model for studying protein aging in particular, and molecular aging in general. This aging is the cause of most lens cataracts, the leading cause of human blindness worldwide, and presbyopia, the inability to focus up close as we get older.\nZebrafish typically have a lifespan of 3-5 years in a research laboratory. This means that zebrafish become “middle-aged” by 3 years, allowing us to more quickly study the effects of aging."
+    "text": "The third Ohio Zebrafish Undergraduate Research Conference (OHZU) was held at Ashland University on March 22nd. I co-founded this conference in 2019 with my colleague Sarah Petersen from Kenyon College. This year we were joined by Monica Blatnik of Oberlin College, who will host our 4th meeting in 2027.\n\n\n\n\n\n\nCo-organizer Sarah Petersen recognizes our best presentation awardee, Gabriel Otubu, from the University of Maryland, Baltimore County\n\n\n\n\n\n\n\nSix students from our lab presented at the meeting\n\n\n\n\n\n\n\n\nLab member Maddie Dolenga wins honorable mention for best presentation"
   },
   {
     "objectID": "teaching.html",
@@ -98,11 +70,46 @@
     "text": "Molecular Biology (Bio 428)\nStudents used a variety of techniques to genotype members of the class for a single nucleotide polymorphism (SNP), including restriction enzyme digest, Sanger sequencing, and high resolution melt. They compared the prevalence of different genotypes in the class to proportions reported in public databases for the global population. Below is an example of a figure generated by one student to present these data:\n\n\n\nGenotyping for an SNP in the gene CDK3"
   },
   {
-    "objectID": "posts/2025-03-22-OHZU-2025/index.html",
-    "href": "posts/2025-03-22-OHZU-2025/index.html",
-    "title": "3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "The third Ohio Zebrafish Undergraduate Research Conference (OHZU) was held at Ashland University on March 22nd. I co-founded this conference in 2019 with my colleague Sarah Petersen from Kenyon College. This year we were joined by Monica Blatnik of Oberlin College, who will host our 4th meeting in 2027.\n\n\n\n\n\n\nCo-organizer Sarah Petersen recognizes our best presentation awardee, Gabriel Otubu, from the University of Maryland, Baltimore County\n\n\n\n\n\n\n\nSix students from our lab presented at the meeting\n\n\n\n\n\n\n\n\nLab member Maddie Dolenga wins honorable mention for best presentation"
+    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
+  },
+  {
+    "objectID": "research.html#using-zebrafish-to-study-vision",
+    "href": "research.html#using-zebrafish-to-study-vision",
+    "title": "Research",
+    "section": "",
+    "text": "Our lab uses the small zebrafish to understand how the lens of the eye develops, functions, and what happens as it gets older. Why study the lens? As we get older the lens naturally becomes cloudy to produce cataracts, one of the leading causes of blindness worldwide. Gene mutations can also cause early developing congenital cataracts in children. Understanding the causes of cataracts can lead to better prevention.\n\n\n\n\n\n\n\nAdult zebrafish and closeup of eye with lens cataract\n\n\n\n\n\n\n\n\nAnother reason to study the eye lens is to explain how it becomes biological glass. The lens is made of living cells, but most of those cells lose their nuclei and other internal structures, or organelles. This means that the cells at the center of our lens, which were produced before our birth, are older than we are, and must function without the ability to repair and replace their components. This is highly unusual, allowing us to explore some fundamental cell biology.\n\nWhy zebrafish? Like many fishes, the females release eggs that are fertilized in the water by males. We can collect these fertilized eggs and grow the baby fish (embryos) in petri dishes. Most of the zebrafish’s organs, including the eye, develop in 2-3 days and the embryos are transparent. That allows us to watch lens development in real time in a live animal. The process is similar to what happens in humans, so zebrafish work can be translated to human health.\n\n\n\n\n\n\n2-cell stage embryo\n\n\n\n\n\n\n\n24 hours old\n\n\n\n\n\n\n\n\n\n3 days old\n\n\n\n\n\n\n\nImage of live lens in the eye\n\n\n\n\n\nMany molecular tools, like CRISPR gene editing, allow us to tinker with zebrafish lens development to see how it works. Using this approach we are pursuing the following research questions:"
+  },
+  {
+    "objectID": "research.html#what-genes-regulate-eye-lens-development",
+    "href": "research.html#what-genes-regulate-eye-lens-development",
+    "title": "Research",
+    "section": "What genes regulate eye lens development?",
+    "text": "What genes regulate eye lens development?\nPrevious work from many labs has identified a number of genes required to make a healthy eye lens. Much of this work is done in mammal model species, like the mouse. Here is an excellent review of what is known about the molecular control of lens development. However, there are multiple open questions about lens development and likely many undiscovered controls on the process. We recently worked with our colleague Dylan Farnsworth at the University at Albany to publish the first atlas describing gene expression at the individual cell level during lens development for any vertebrate species. This zebrafish data showed that there are numerous genes that are highly expressed in lens cells with no currently known lens function. We are using CRISPR/Cas9 editing to damage these genes to identify novel mechanisms involved in lens development.\n\n\n\nUndergraduate research students in the lab present results from our screen of novel lens development genes at ARVO meeting in 2025"
+  },
+  {
+    "objectID": "research.html#how-do-the-most-abundant-proteins-in-the-lens-work",
+    "href": "research.html#how-do-the-most-abundant-proteins-in-the-lens-work",
+    "title": "Research",
+    "section": "How do the most abundant proteins in the lens work?",
+    "text": "How do the most abundant proteins in the lens work?\nThe primary job of the lens is to focus incoming light on the retina so that we can produce clear images of our surroundings. Focusing light requires that it be bent, or refracted, much like the light passing through a camera lens. The lens produces this refraction by packing its central fiber cells with large quantities of proteins called lens crystallins. We have used zebrafish to better understand the role that these proteins play during lens development and to compare their function to the same proteins in humans. We have even compared the same lens crystallin protein in animals living in a wide range of temperatures, including the antarctic toothfish, to discover how the protein evolves to function at these temperatures.\n\nIt has been hypothesized that lens crystallins may play broader roles than simply producing the density needed for light refraction. We are currently using CRISPR-generated fish lacking two different alpha-crystallins to explore how their loss may impact developmental processes both within the lens and in other parts of the body."
+  },
+  {
+    "objectID": "research.html#what-happens-as-the-lens-ages",
+    "href": "research.html#what-happens-as-the-lens-ages",
+    "title": "Research",
+    "section": "What happens as the lens ages?",
+    "text": "What happens as the lens ages?\nBecause most of the cells in the lens lack nuclei they are not able to replace proteins as they age. This makes the lens an excellent model for studying protein aging in particular, and molecular aging in general. This aging is the cause of most lens cataracts, the leading cause of human blindness worldwide, and presbyopia, the inability to focus up close as we get older.\nZebrafish typically have a lifespan of 3-5 years in a research laboratory. This means that zebrafish become “middle-aged” by 3 years, allowing us to more quickly study the effects of aging."
+  },
+  {
+    "objectID": "posts/2026-05-12-lab-graduates/index.html",
+    "href": "posts/2026-05-12-lab-graduates/index.html",
+    "title": "Lab Graduates on to Next Steps",
+    "section": "",
+    "text": "Our Spring 2026 lab graduates"
   },
   {
     "objectID": "posts/2025-05-31-ARVO-2025/index.html",
@@ -116,7 +123,7 @@
     "href": "news.html",
     "title": "News",
     "section": "",
-    "text": "New Website is Live\n\n\n\nR\n\n\n\nUsing Quarto and R to make a new professional site\n\n\n\n\n\n\nJun 18, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nAssociation for Research in Vision and Ophthalmology meeting ’25\n\n\n\nMeetings\n\n\n\nThe lab heads to Salt Lake City to present our work\n\n\n\n\n\n\nMay 31, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nHonors Capstone Defenses\n\n\n\nStudents\n\n\n\nErica and Taylor successfully defend their research\n\n\n\n\n\n\nApr 24, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University\n\n\n\nMeetings\n\n\n\nThis year’s meeting brought 67 participants from 11 institutions and 4 companies\n\n\n\n\n\n\nMar 22, 2025\n\n\n\n\n\n\nNo matching items"
+    "text": "Lab Graduates on to Next Steps\n\n\n\nStudents\n\n\n\nThree members of the lab start graduate and medical lab science programs\n\n\n\n\n\n\nMay 12, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew Website is Live\n\n\n\nR\n\n\n\nUsing Quarto and R to make a new professional site\n\n\n\n\n\n\nJun 18, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nAssociation for Research in Vision and Ophthalmology meeting ’25\n\n\n\nMeetings\n\n\n\nThe lab heads to Salt Lake City to present our work\n\n\n\n\n\n\nMay 31, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nHonors Capstone Defenses\n\n\n\nStudents\n\n\n\nErica and Taylor successfully defend their research\n\n\n\n\n\n\nApr 24, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n3rd Ohio Zebrafish Undergraduate Research Conference held at Ashland University\n\n\n\nMeetings\n\n\n\nThis year’s meeting brought 67 participants from 11 institutions and 4 companies\n\n\n\n\n\n\nMar 22, 2025\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "publications.html",
