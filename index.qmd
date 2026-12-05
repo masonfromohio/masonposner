@@ -11,12 +11,14 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/masonposner/
-    - icon: google
+    - icon: gscholar
       text: Google Scholar
       href: https://scholar.google.com/citations?user=rfSjsnkAAAAJ&hl=en
-    - text: ORCiD
+    - icon: orcid
+      text: ORCiD
       href: https://orcid.org/0000-0003-2817-3395
-    - text: Bluesky
+    - icon: bluesky
+      text: Bluesky
       href: https://bsky.app/profile/mason91.bsky.social
 ---
 
